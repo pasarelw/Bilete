@@ -1,0 +1,54 @@
+[
+ {
+  "creat": 1797767600000,
+  "data": "2026-12-20",
+  "intro": "Trei meciuri de diseară: un favorit clar, un meci de goluri și Real la final.",
+  "meciuri": [
+   {
+    "a": "Arsenal",
+    "b": "Manchester United",
+    "contra": "Arsenal joacă fără Saka și Zubimendi. Înainte de 4-1 cu Bournemouth, nu mai câștigase din 7 noiembrie.",
+    "cota": 1.39,
+    "da": "Arsenal are 34 de puncte și doar o înfrângere în 15 etape, iar United a strâns 11 puncte. United n-a câștigat niciunul din ultimele 5 meciuri în deplasare și a luat 12 goluri în ele. Îi lipsesc Baleba, Sesko, Ugarte și Yoro.",
+    "liga": "Premier League",
+    "ora": "18:30",
+    "pont": "1 solist (Arsenal câștigă)",
+    "sansa": 71,
+    "stare": "joc",
+    "sursa": "Cota Superbet România, preluată de pe xbets.ro în dimineața de 20 decembrie. Șansa e cea din datele de meci, nu calculul meu.",
+    "zis": "Primul loc contra locului 19, pe Emirates. Arsenal e favorita pe bune, dar la 1.39 nu primești nimic cadou."
+   },
+   {
+    "a": "Atalanta",
+    "b": "Napoli",
+    "contra": "De Bruyne e dat absent de majoritatea surselor, iar Raspadori lipsește și el, deci se pierde și din atac. Napoli a făcut 1-1 cu Milan etapa trecută, iar un meci închis sub Allegri nu miră pe nimeni.",
+    "cota": 1.47,
+    "da": "Napoli vine fără fundașii Buongiorno, Beukema și Rrahmani, plus portarul Meret. Atalanta nu-i are pe portarul Carnesecchi și pe Hien. Ultimele 5 meciuri directe au avut în medie 3,4 goluri.",
+    "liga": "Serie A",
+    "ora": "21:45",
+    "pont": "Peste 2.5 goluri",
+    "sansa": null,
+    "stare": "joc",
+    "sursa": "Cota Superbet Polonia, de pe meczyki.pl, 20 decembrie. În România poate fi puțin diferită.",
+    "zis": "Nu aleg câștigătoarea, că e meci de monedă aruncată. Merg pe goluri, pentru că ambele apărări sunt cârpite."
+   },
+   {
+    "a": "Deportivo La Coruña",
+    "b": "Real Madrid",
+    "contra": "Deportivo a pierdut doar 5 din 16 și a scos 7 egaluri. E ultimul meci din seară, deci poate pica biletul exact la final.",
+    "cota": 1.22,
+    "da": "Real e pe 2, cu 13 victorii din 17, și vine după 5-0 cu Osasuna. E la mare distanță de Barcelona, așa că nu-și permite pași greșiți. Deportivo e nou-promovată, cu 19 puncte.",
+    "liga": "La Liga",
+    "ora": "22:00",
+    "pont": "2 solist (Real câștigă)",
+    "sansa": 82,
+    "stare": "joc",
+    "sursa": "Cota Superbet Polonia, de pe igamingpolska.pl, 20 decembrie. Șansa e cea din datele de meci.",
+    "zis": "Cel mai sigur meci de pe bilet și cel mai prost plătit. Îl țin ca să urc cota, nu pentru valoare."
+   }
+  ],
+  "miza": 10,
+  "titlu": "Arsenal, goluri la Bergamo și Real la final",
+  "id": "b-20dec"
+ }
+]
